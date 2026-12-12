@@ -1,0 +1,10 @@
+{
+  "tool": "dsh-pick",
+  "anchor": "2026-12-11",
+  "asOf": "2026-12-12",
+  "total": 9327,
+  "deepCount": 355,
+  "withInstallFacts": 9327,
+  "bytes": 6188044,
+  "builtAt": "2026-12-12T19:01:14.431Z"
+}
